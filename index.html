@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jakarta Oriental Restaurant | Authentic Indonesian Cuisine in Jeddah</title>
+<meta name="description" content="Jakarta Oriental Restaurant — authentic Indonesian & Oriental flavors in Jeddah. Sambal, satay, rendang and more, served the traditional way.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- decorative batik texture layer -->
+<div class="batik-veil" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="header-inner container">
+    <a class="brand" href="#top" aria-label="Jakarta Oriental — home">
+      <span class="brand-seal">
+        <svg viewBox="0 0 100 100" class="seal-svg" aria-hidden="true">
+          <circle cx="50" cy="50" r="46" class="seal-ring"/>
+          <circle cx="50" cy="50" r="37" class="seal-ring-thin"/>
+          <path class="seal-motif" d="M50 20c-5 8-15 10-15 22 0 9 7 16 15 16s15-7 15-16c0-12-10-14-15-22z"/>
+          <circle cx="50" cy="63" r="4" class="seal-dot"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Jakarta Oriental</span>
+        <span class="brand-sub" data-i18n="brandSub">Restaurant &amp; Kopi House</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#about" data-i18n="navAbout">Our Story</a>
+      <a href="#menu" data-i18n="navMenu">Menu</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#visit" data-i18n="navVisit">Visit Us</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow" data-i18n="heroEyebrow">Selamat Datang — Jeddah</p>
+    <h1 class="hero-title">
+      <span data-i18n="heroTitle1">Flavors carried</span>
+      <em data-i18n="heroTitle2">from the archipelago</em>
+    </h1>
+    <p class="hero-lede" data-i18n="heroLede">
+      Sambal pounded fresh, satay charred over coals, rice simmered in coconut milk —
+      Jakarta Oriental brings the table of Indonesia to the coast of the Red Sea.
+    </p>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn btn-primary" data-i18n="heroCta1">Explore the Menu</a>
+      <a href="https://instagram.com/jakartaoriental" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="heroCta2">Reserve via Instagram</a>
+    </div>
+    <div class="hero-skewer" aria-hidden="true">
+      <svg viewBox="0 0 220 140" class="skewer-svg">
+        <line x1="14" y1="70" x2="206" y2="70" class="skewer-stick"/>
+        <g class="skewer-chunks">
+          <rect x="30" y="55" width="26" height="30" rx="6"/>
+          <rect x="68" y="52" width="24" height="34" rx="6"/>
+          <rect x="104" y="56" width="26" height="28" rx="6"/>
+          <rect x="140" y="53" width="24" height="32" rx="6"/>
+          <rect x="176" y="56" width="22" height="28" rx="6"/>
+        </g>
+      </svg>
+      <div class="steam s1"></div>
+      <div class="steam s2"></div>
+      <div class="steam s3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE STRIP ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Sate Ayam</span><span>·</span><span>Rendang</span><span>·</span><span>Nasi Goreng</span><span>·</span>
+    <span>Gado-Gado</span><span>·</span><span>Soto Jakarta</span><span>·</span><span>Sambal Belado</span><span>·</span>
+    <span>Sate Ayam</span><span>·</span><span>Rendang</span><span>·</span><span>Nasi Goreng</span><span>·</span>
+    <span>Gado-Gado</span><span>·</span><span>Soto Jakarta</span><span>·</span><span>Sambal Belado</span><span>·</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-art" aria-hidden="true">
+      <svg viewBox="0 0 320 320" class="banana-leaf-svg">
+        <path class="leaf-shape" d="M160 20c70 10 130 60 130 150 0 70-60 130-130 130S30 240 30 170C30 80 90 30 160 20z"/>
+        <path class="leaf-vein" d="M160 40 C160 120 160 200 160 290"/>
+        <path class="leaf-vein-side" d="M160 90 C120 100 90 120 70 150"/>
+        <path class="leaf-vein-side" d="M160 90 C200 100 230 120 250 150"/>
+        <path class="leaf-vein-side" d="M160 150 C120 165 95 190 80 215"/>
+        <path class="leaf-vein-side" d="M160 150 C200 165 225 190 240 215"/>
+      </svg>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow" data-i18n="aboutEyebrow">Our Story</p>
+      <h2 data-i18n="aboutTitle">A warung's heart, in a Jeddah dining room</h2>
+      <p data-i18n="aboutBody1">
+        Jakarta Oriental opened its doors to bring the honest, deeply-spiced cooking of Java, Sumatra
+        and Bali to the Kingdom — the kind of food you find at a family table, not a hotel buffet.
+        Every sambal is pounded by hand, every satay is fanned over real charcoal, and every pot of
+        rendang simmers for hours until the coconut milk turns to gold.
+      </p>
+      <p data-i18n="aboutBody2">
+        Alongside our Indonesian kitchen, we keep a second stove running Chinese-Indonesian favorites —
+        nasi goreng, mie goreng, chop suey — the dishes that grew up alongside Jakarta's own street food.
+      </p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label" data-i18n="statDishes">dishes on the menu</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label" data-i18n="statSpice">hand-ground sambal</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label" data-i18n="statKitchens">kitchens, one house</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu-section" id="menu">
+  <div class="container">
+    <p class="eyebrow center" data-i18n="menuEyebrow">Daftar Menu</p>
+    <h2 class="section-title center" data-i18n="menuTitle">The Full Menu</h2>
+    <p class="section-lede center" data-i18n="menuLede">Prices in Saudi Riyal (SR). Every dish is prepared to order.</p>
+
+    <div class="menu-tabs" id="menuTabs" role="tablist"></div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <p class="eyebrow center" data-i18n="galleryEyebrow">Sekilas</p>
+    <h2 class="section-title center" data-i18n="galleryTitle">A Glimpse of the Table</h2>
+    <div class="gallery-grid">
+      <div class="gallery-tile tile-a">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80" class="g-plate"/><path class="g-food" d="M60 110c10-30 60-40 80-10 10 15-5 35-30 35-30 0-58-10-50-25z"/><circle cx="80" cy="95" r="6" class="g-dot"/><circle cx="115" cy="85" r="5" class="g-dot"/></svg>
+        <span data-i18n="gal1">Sambal &amp; Satay</span>
+      </div>
+      <div class="gallery-tile tile-b">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><rect x="30" y="60" width="140" height="90" rx="14" class="g-bowl"/><path class="g-steam-g s1" d="M80 55c0-10 8-10 8-20"/><path class="g-steam-g s2" d="M110 55c0-10 8-10 8-20"/></svg>
+        <span data-i18n="gal2">Soup Kettle</span>
+      </div>
+      <div class="gallery-tile tile-c">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><path class="g-leaf" d="M100 20c50 10 70 60 60 110-8 40-50 55-80 40s-45-55-35-95c8-32 30-50 55-55z"/></svg>
+        <span data-i18n="gal3">Banana Leaf Service</span>
+      </div>
+      <div class="gallery-tile tile-d">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="70" class="g-plate2"/><circle cx="100" cy="100" r="45" class="g-rice"/><circle cx="100" cy="80" r="14" class="g-egg"/></svg>
+        <span data-i18n="gal4">Nasi Goreng Night</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / CONTACT ============ -->
+<section class="visit" id="visit">
+  <div class="visit-pattern" aria-hidden="true"></div>
+  <div class="container visit-inner">
+    <div class="visit-col">
+      <p class="eyebrow" data-i18n="visitEyebrow">Find Us</p>
+      <h2 data-i18n="visitTitle">Visit Jakarta Oriental</h2>
+      <ul class="visit-list">
+        <li>
+          <strong data-i18n="visitAddrLabel">Address</strong>
+          <span data-i18n="visitAddr">Jeddah, Makkah Region, Saudi Arabia</span>
+        </li>
+        <li>
+          <strong data-i18n="visitHoursLabel">Hours</strong>
+          <span data-i18n="visitHours">Daily · 1:00 PM – 12:30 AM</span>
+        </li>
+        <li>
+          <strong data-i18n="visitPhoneLabel">Reservations</strong>
+          <span dir="ltr">+966 12 XXX XXXX</span>
+        </li>
+        <li>
+          <strong data-i18n="visitServiceLabel">Service Charge</strong>
+          <span data-i18n="visitService">15% — included on all dine-in checks</span>
+        </li>
+      </ul>
+    </div>
+    <div class="visit-col visit-social">
+      <p class="eyebrow" data-i18n="followEyebrow">Follow the Kitchen</p>
+      <h3 data-i18n="followTitle">Daily specials live on social</h3>
+      <div class="social-cards">
+        <a class="social-card" href="https://instagram.com/jakartaoriental" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+          <span class="social-text">
+            <span class="social-label">Instagram</span>
+            <span class="social-handle">@jakartaoriental</span>
+          </span>
+        </a>
+        <a class="social-card" href="https://snapchat.com/add/jakartaoriental" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true"><path d="M12 3c3.2 0 5 2.2 5 5.2 0 1.6-.1 2.7.2 3.5.3.7 1 1.1 2 1.5.3.1.6.4.5.8-.2.7-1.3 1.1-2.2 1.4-.2.6-.4 1.2-.9 1.3-.5.1-1.1-.1-1.7-.1-.7 0-1.1.4-2.9 1.6-1.8-1.2-2.2-1.6-2.9-1.6-.6 0-1.2.2-1.7.1-.5-.1-.7-.7-.9-1.3-.9-.3-2-.7-2.2-1.4-.1-.4.2-.7.5-.8 1-.4 1.7-.8 2-1.5.3-.8.2-1.9.2-3.5C7 5.2 8.8 3 12 3z"/></svg>
+          <span class="social-text">
+            <span class="social-label">Snapchat</span>
+            <span class="social-handle">jakartaoriental</span>
+          </span>
+        </a>
+      </div>
+      <a href="#menu" class="btn btn-primary btn-wide" data-i18n="visitCta">See Tonight's Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-name">Jakarta Oriental</span>
+      <p data-i18n="footerTagline">Indonesian &amp; Oriental cuisine, cooked the honest way — Jeddah, Saudi Arabia.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about" data-i18n="navAbout">Our Story</a>
+      <a href="#menu" data-i18n="navMenu">Menu</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#visit" data-i18n="navVisit">Visit Us</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://instagram.com/jakartaoriental" target="_blank" rel="noopener">Instagram · @jakartaoriental</a>
+      <a href="https://snapchat.com/add/jakartaoriental" target="_blank" rel="noopener">Snapchat · jakartaoriental</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footerCopy">© 2026 Jakarta Oriental Restaurant. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
